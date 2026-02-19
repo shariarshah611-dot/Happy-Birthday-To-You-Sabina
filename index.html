@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Gift for Sabina</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bdaySong" src="h1.mp3" loop></audio>
+
+    <div id="gift-overlay">
+        <div class="gift-box">
+            <h2>Open Birthday Gift</h2>
+            <p>From: Shihab</p>
+            <button onclick="openGift()">Click to Open ✨</button>
+        </div>
+    </div>
+
+    <div id="main-card" class="hidden">
+        <div class="butterfly-container" id="butterflies"></div>
+
+        <div class="card-content">
+            <h1 class="reveal-text">Happy Birthday To You <br><span>Sabina</span></h1>
+            
+            <div class="cake-container">
+                <img src="h2.jpeg" alt="Birthday Cake" class="cake-img">
+            </div>
+
+            <div class="wish-note">
+                <p>May your day be as beautiful as butterflies!</p>
+                <p class="from-tag">- From Shihab</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

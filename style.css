@@ -1,0 +1,103 @@
+/* style.css */
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+/* গিফট ওপেন ইন্টারফেস */
+#gift-overlay {
+    position: fixed;
+    inset: 0;
+    background: #fff;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s ease-in-out;
+}
+
+.gift-box {
+    text-align: center;
+    padding: 40px;
+    border: 3px dashed #ff4081;
+    border-radius: 20px;
+}
+
+button {
+    background: #ff4081;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 64, 129, 0.4);
+}
+
+/* মূল কার্ড */
+.hidden { display: none; }
+
+#main-card {
+    position: relative;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    animation: fadeIn 2s;
+}
+
+/* টেক্সট রিভিল এনিমেশন (ছোট থেকে বড়) */
+.reveal-text {
+    font-size: 2rem;
+    color: #d81b60;
+    animation: zoomText 3s infinite alternate ease-in-out;
+}
+
+.reveal-text span {
+    font-size: 3.5rem;
+    display: block;
+    color: #ad1457;
+}
+
+@keyframes zoomText {
+    0% { transform: scale(0.8); }
+    100% { transform: scale(1.1); }
+}
+
+/* কেকের ছবি */
+.cake-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 8px solid white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    margin: 20px 0;
+}
+
+/* প্রজাপতি উড়ার লজিক */
+.butterfly {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background: url('https://cdn-icons-png.flaticon.com/512/3063/3063717.png') no-repeat;
+    background-size: contain;
+    z-index: 5;
+    animation: fly 6s linear infinite;
+}
+
+@keyframes fly {
+    0% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translate(100vw, -100vh) rotate(360deg); opacity: 0; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
